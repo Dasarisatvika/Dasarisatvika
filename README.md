@@ -1,7 +1,4 @@
-## Hi there 👋
-
-<!--
-**Dasarisatvika/Dasarisatvika** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi 👋 I'm SATVIKA
 
 Email me : satvikadasari0917@gmail.com
 
